@@ -15,4 +15,3 @@ if 1 <= k <= 25:
     print("Encrypted text:", result)
 else:
     print("Invalid key! Enter a key between 1 and 25.")
-
